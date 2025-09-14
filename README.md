@@ -188,9 +188,6 @@ This process might take a while, you might need coffee break here. It tooks  min
 
 
 
-source:
-
-- [Tutorial by Date with Data](https://www.youtube.com/watch?v=yIc5a7C8aHs)
 
 
 
@@ -202,11 +199,3 @@ source:
 
 
 
-
-
-
-
-
-References:
--  [Spotify playlist data engineering by Date with Data](https://www.youtube.com/watch?v=yIc5a7C8aHs)
--  [Creating IAM user](https://www.youtube.com/watch?v=ubrE4xq9_9c)
